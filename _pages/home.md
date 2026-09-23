@@ -193,7 +193,7 @@ social: false # includes social icons at the bottom of the page
 
 
   <!-- CARD 3 -->
-  <a href="/case_studies/3_case_study/" style="
+  <a href="/case_studies/4_case_study/" style="
     display: block;
     width: 23%;
     min-width: 240px;
@@ -229,7 +229,7 @@ social: false # includes social icons at the bottom of the page
 
 
   <!-- CARD 4 -->
-  <a href="/case_studies/4_case_study/" style="
+  <a href="/case_studies/3_case_study/" style="
     display: block;
     width: 23%;
     min-width: 240px;
