@@ -106,7 +106,7 @@ nav_order: 3.5
 <p class="cx-note"><i class="fa-solid fa-lock"></i>Fixed scope and agreed milestones. Your data stays on your systems, and I'm happy to work under NDA.</p>
 
 <blockquote class="cx-quote">
-  As a newly established laboratory with limited manpower, we greatly benefited from Yuka's invaluable training and support, which accelerated the establishment of our bioinformatics workflows. Her rigorous approach to bioinformatics documentation and data management provided a robust framework for ensuring reproducibility, traceability, and long-term continuity. Under her guidance, we have gained greater confidence in the reliability and robustness of our bioinformatics pipelines.
+  As a newly established laboratory with limited manpower, we greatly benefited from Yuka's invaluable training and support, which <b>accelerated the establishment of our bioinformatics workflows</b>. Her rigorous approach to bioinformatics documentation and data management provided a robust framework for ensuring reproducibility, traceability, and long-term continuity. Under her guidance, we have gained greater confidence in the reliability and robustness of our bioinformatics pipelines.
   <footer>Assistant Professor Cheryl Lee, PhD, Department of Microbiology and Immunology, NUS</footer>
 </blockquote>
 
