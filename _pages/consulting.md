@@ -59,6 +59,8 @@ nav_order: 3.5
 
 <p>I help research teams in academic labs and biotech startups turn sequencing data into conclusions and decisions they can defend, and build the in-house capability to carry the work forward.</p>
 
+<br />
+
 ---
 
 <h4>Sound familiar?</h4>
@@ -70,6 +72,8 @@ nav_order: 3.5
   <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-person-walking-arrow-right"></i><p>Know-how leaves with the RA</p></div><div class="cx-caption">04 Sustain</div></div>
   <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-rotate"></i><p>Results hard to reproduce</p></div><div class="cx-caption">04 Sustain</div></div>
 </div>
+
+<br />
 
 ---
 
@@ -103,12 +107,13 @@ nav_order: 3.5
 </div>
 <p class="cx-loop">Design → Analyse → Prioritise → Sustain: start at any stage.</p>
 
-<p class="cx-note"><i class="fa-solid fa-lock"></i>Fixed scope and agreed milestones. Your data stays on your systems, and I'm happy to work under NDA.</p>
 
 <blockquote class="cx-quote">
   As a newly established laboratory with limited manpower, we greatly benefited from Yuka's invaluable training and support, which <b>accelerated the establishment of our bioinformatics workflows</b>. Her rigorous approach to bioinformatics documentation and data management provided a robust framework for ensuring reproducibility, traceability, and long-term continuity. Under her guidance, we have gained greater confidence in the reliability and robustness of our bioinformatics pipelines.
   <footer>Assistant Professor Cheryl Lee, PhD, Department of Microbiology and Immunology, NUS</footer>
 </blockquote>
+
+<br />
 
 ---
 
@@ -129,6 +134,8 @@ nav_order: 3.5
   <div class="cx-tile"><i class="fa-solid fa-compass"></i><p><b>Advisory</b><br>Part-time input on roadmap</p></div>
 </div>
 
+<br />
+
 ---
 
 <h4>Who you'd work with</h4>
@@ -141,6 +148,8 @@ nav_order: 3.5
 - Engine Biosciences: scientific strategy for an ML-powered combinatorial CRISPR screening platform; target-ranking frameworks; cloud compute infrastructure
 - Illumina: ML drug-target discovery algorithms; clinical genomics benchmarking; cloud, on-prem and privacy-preserving analytics platform development; bioinformatics software product development, launches and customer support
 - Inventor on a patent for causal-gene variant detection
+
+<br />
 
 <p>For a 30-minute intro call, email me at <a href="mailto:yuka.w.suzuki@gmail.com?subject=Intro%20call">yuka.w.suzuki@gmail.com</a>.</p>
 
