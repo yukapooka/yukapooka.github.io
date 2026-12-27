@@ -2,7 +2,6 @@
 layout: page
 title: consulting
 permalink: /consulting/
-description: Bioinformatics and data analytics consulting for academic labs, biotech startups and AI-for-biology companies, Singapore
 nav: true
 nav_order: 3.5
 ---
@@ -58,9 +57,7 @@ nav_order: 3.5
   </div>
 </div>
 
-<p>I help academic labs and biotech startups get more out of their sequencing data: sound study design, analysis you can defend, and a team that can carry the work on after I leave.</p>
-
-<p>Running an analysis is the easy part. Judging whether the QC, the hits and the design hold up takes experience. That judgement, and the training to build it in your team, is what I bring.</p>
+<p>I help research teams in academic labs and biotech startups turn sequencing data into conclusions and decisions they can defend, and build the in-house capability to carry the work forward.</p>
 
 ---
 
@@ -136,7 +133,7 @@ nav_order: 3.5
 
 <h4>Who you'd work with</h4>
 
-<p><b>Yuka Suzuki, PhD</b>, independent consultant based in Singapore.</p>
+<p><b>Yuka Suzuki, PhD</b>, independent consultant based in Singapore, working with teams worldwide.</p>
 
 - PhD Computational Biology, Duke-NUS · MSc Cancer Biology, UCL · BSc Life Sciences (Biomedical Sciences), NUS
 - 13 years in genomics and bioinformatics software, across industry (startup, MNC) and academia

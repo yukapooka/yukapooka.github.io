@@ -7,6 +7,9 @@ nav_order: 2
 
 ---
 <h4>Experience</h4>
+<h5><a href="{{ '/consulting/' | relative_url }}">Independent Consultant</a></h5> <h6>Bioinformatics Consulting / Analysis, Training and Lab Practice</h6> <i>Singapore</i> <p>Help academic labs and biotech startups build bioinformatics capability, from study design and analysis to training their own teams.</p> <h6><b>Independent Bioinformatics Consultant</b> <i>Nov 2026 – present</i></h6> <ul style="padding-left: 30px;"> <li>Build bioinformatics capability in newly established research labs: reproducible analysis pipelines, data management practices and documentation the team can run and extend on its own.</li> <li>Train lab members to carry out and interpret analyses independently, through hands-on sessions and written playbooks.</li> <li>Scope each engagement with a written statement of work, milestones and acceptance tests, with a support window after handover.</li> </ul> <br />
+
+---
 
 <h5><a href="https://www.illumina.com/">Illumina</a></h5>
 <h6>Genomics / Product and Workflow Development</h6>
