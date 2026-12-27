@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-consulting",
           title: "consulting",
-          description: "Bioinformatics and data analytics consulting for academic labs, biotech startups and AI-for-biology companies, Singapore",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/consulting/";
