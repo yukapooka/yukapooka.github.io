@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/projects/";
           },
+        },{id: "nav-consulting",
+          title: "consulting",
+          description: "Bioinformatics and data analytics consulting for academic labs, biotech startups and AI-for-biology companies, Singapore",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/consulting/";
+          },
         },{id: "nav-case-studies",
           title: "case studies",
           description: "",
