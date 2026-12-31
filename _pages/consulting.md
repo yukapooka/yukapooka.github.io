@@ -49,7 +49,7 @@ nav_order: 3.5
   .cx-note i { color: var(--cx-accent); margin-right: 0.35rem; }
   .cx-startline { font-size: 0.92rem; margin: 0.2rem 0 1rem; }
   .cx-startline b { color: var(--cx-accent); }
-  .cx-tiles3 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .cx-tiles2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
   .cx-sub { font-size: 1.05rem; font-weight: 600; margin: 1.4rem 0 0.4rem; color: var(--global-text-color, #222); }
 </style>
 
@@ -63,8 +63,6 @@ nav_order: 3.5
 
 <p>I help research teams in academic labs and biotech startups turn sequencing data into conclusions and decisions they can defend, and build the in-house capability to carry the work forward.</p>
 
-<br />
-
 ---
 
 <h4>For academic labs</h4>
@@ -77,18 +75,15 @@ nav_order: 3.5
   <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-signs-post"></i><p>Promising results, no clear next step</p></div><div class="cx-caption">01 Design</div></div>
   <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-magnifying-glass"></i><p>A second opinion before publishing</p></div><div class="cx-caption">02 Analyse</div></div>
   <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-filter"></i><p>Too many hits, too little budget</p></div><div class="cx-caption">03 Prioritise</div></div>
-  <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-person-walking-arrow-right"></i><p>Know-how leaves with the RA</p></div><div class="cx-caption">04 Sustain</div></div>
-  <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-rotate"></i><p>Results hard to reproduce</p></div><div class="cx-caption">04 Sustain</div></div>
+  <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-rotate"></i><p>Work that's hard to reproduce or hand over</p></div><div class="cx-caption">04 Sustain</div></div>
 </div>
-
-
 
 <h5 class="cx-sub">What I offer</h5>
 
 <div class="cx-grid">
   <div class="cx-card">
     <i class="fa-solid fa-compass-drafting"></i><div class="cx-num">01 · DESIGN</div>
-    <h5>Analysis strategy and systems design</h5>
+    <h5>Strategy and systems design</h5>
     <p>Plan the analysis behind your study, and design how computation and wet-lab work feed each other in an iterative loop.</p>
   </div>
   <div class="cx-card">
@@ -107,7 +102,6 @@ nav_order: 3.5
     <p>Training, reproducible practices and playbooks, so your team runs the work.</p>
   </div>
 </div>
-<p class="cx-loop">Design → Analyse → Prioritise → Sustain: start at any stage.</p>
 
 
 <blockquote class="cx-quote">
@@ -115,13 +109,11 @@ nav_order: 3.5
   <footer>Assistant Professor Cheryl Lee, PhD, Department of Microbiology and Immunology, NUS</footer>
 </blockquote>
 
-<br />
-
 ---
 
 <h4>For biotech and AI-for-biology companies</h4>
 
-<p>Whether you're building an AI platform or your own discovery pipeline, I can act as your senior bioinformatics lead, helping your team turn data into results scientists trust.</p>
+<p>Whether you're building an AI platform or your own discovery pipeline, I bring bioinformatics strategy and expertise to your team.</p>
 
 <div class="cx-pipe">
   <div class="cx-node"><i class="fa-solid fa-database"></i>Your data, pipeline or AI tool</div><span class="cx-arrow">→</span>
@@ -129,33 +121,29 @@ nav_order: 3.5
   <div class="cx-node"><i class="fa-solid fa-circle-check"></i>Results your team and users trust</div>
 </div>
 
-<div class="cx-tiles cx-tiles3">
+<div class="cx-tiles cx-tiles2">
   <div class="cx-tile"><i class="fa-solid fa-route"></i><p><b>Scientific / bioinformatics roadmap</b><br>Which workflows and data types to support, and in what order</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-clipboard-check"></i><p><b>Validation strategy</b><br>What "correct" looks like for each workflow, and how to demonstrate it</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-user-shield"></i><p><b>Expert review design</b><br>Where expert judgement matters most, and sensible defaults for non-experts</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-server"></i><p><b>Pipelines and infrastructure</b><br>Modular, reproducible pipelines that plug into internal analytics platforms, on cloud and on-prem compute (e.g. AWS, Nextflow, Jenkins)</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-dna"></i><p><b>Domain depth</b><br>High-throughput screens (CRISPR, RNAi), genomics and transcriptomics, oncology, drug discovery, privacy-preserving analytics, systems biology</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-clipboard-check"></i><p><b>Validation and expert review</b><br>Define what "correct" looks like, how to test it computationally, and where expert review fits</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-server"></i><p><b>Pipelines and platforms</b><br>Modular, reproducible pipelines that plug into your analytics platforms, internal or customer-facing</p></div>
   <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>Human-in-the-loop AI</b><br>My particular interest: I prototype tools such as <a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a> and <a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress)</p></div>
 </div>
 
-<br />
 
 ---
 
 <h4>Who you'd work with</h4>
 
-<p><b>Yuka Suzuki, PhD</b>, independent consultant based in Singapore, working with teams worldwide.</p>
+<p><b>Yuka Suzuki, PhD</b>, based in Singapore, working with teams worldwide</p>
 
 - PhD Computational Biology, Duke-NUS · MSc Cancer Biology, UCL · BSc Life Sciences (Biomedical Sciences), NUS
-- 13 years in genomics and bioinformatics across academia, a biotech startup and a global genomics company
-- **Illumina:** ML algorithm development for drug-target discovery; clinical genomics benchmarking; cloud, on-prem and privacy-preserving analytics platforms; bioinformatics software products at development, launch and support stages
-- **Engine Biosciences:** scientific strategy, algorithm development and cloud infrastructure for an ML-powered combinatorial CRISPR screening platform; target-ranking frameworks
-- 11 publications in cancer genomics · inventor on a patent for causal-gene variant detection
-
-<p>For a 30-minute intro call, email me at <a href="mailto:yuka.w.suzuki@gmail.com?subject=Intro%20call">yuka.w.suzuki@gmail.com</a>.</p>
+- 13 years across academia, a biotech startup and a global genomics company
+- **Illumina:** ML algorithm development for drug-target discovery; clinical genomics benchmarking; cloud and on-prem analytics platforms; bioinformatics software products
+- **Engine Biosciences:** strategy, algorithm development and cloud infrastructure for an ML-powered combinatorial CRISPR screening platform
+- **Focus:** high-throughput screens (CRISPR, RNAi), genomics and transcriptomics, oncology, drug discovery, systems biology, data privacy and sharing
+- 11 publications in cancer genomics · patent on causal-gene variant detection
 
 <div class="cx-btns">
-  <a class="cx-btn cx-btn-primary" href="mailto:yuka.w.suzuki@gmail.com?subject=Consulting%20enquiry"><i class="fa-solid fa-envelope"></i> Email me</a>
+  <a class="cx-btn cx-btn-primary" href="mailto:yuka.w.suzuki@gmail.com?subject=Consulting%20enquiry"><i class="fa-solid fa-envelope"></i> Email me for an intro call</a>
   <a class="cx-btn" href="https://www.linkedin.com/in/suzukiyuka/"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
   <a class="cx-btn" href="https://scholar.google.com/citations?hl=en&user=lIh6QvUAAAAJ"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a>
 </div>
