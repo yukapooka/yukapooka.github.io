@@ -47,6 +47,10 @@ nav_order: 3.5
   .cx-banner-text .cx-btn { margin-top: 1rem; }
   .cx-note { font-size: 0.9rem; color: var(--global-text-color-light, #777); }
   .cx-note i { color: var(--cx-accent); margin-right: 0.35rem; }
+  .cx-startline { font-size: 0.92rem; margin: 0.2rem 0 1rem; }
+  .cx-startline b { color: var(--cx-accent); }
+  .cx-tiles3 { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  .cx-sub { font-size: 1.05rem; font-weight: 600; margin: 1.4rem 0 0.4rem; color: var(--global-text-color, #222); }
 </style>
 
 <div class="cx-banner">
@@ -59,11 +63,13 @@ nav_order: 3.5
 
 <p>I help research teams in academic labs and biotech startups turn sequencing data into conclusions and decisions they can defend, and build the in-house capability to carry the work forward.</p>
 
-<br />
-
 ---
 
-<h4>Sound familiar?</h4>
+<h4>For academic labs</h4>
+
+<p>For PIs building computational capability alongside the bench, whether you're setting up a new lab or scaling up sequencing work.</p>
+
+<h5 class="cx-sub">Sound familiar?</h5>
 
 <div class="cx-tiles">
   <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-signs-post"></i><p>Promising results, no clear next step</p></div><div class="cx-caption">01 Design</div></div>
@@ -73,68 +79,59 @@ nav_order: 3.5
   <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-rotate"></i><p>Results hard to reproduce</p></div><div class="cx-caption">04 Sustain</div></div>
 </div>
 
-<br />
-
----
-
-<h4>What I offer</h4>
+<h5 class="cx-sub">What I offer</h5>
 
 <div class="cx-grid">
   <div class="cx-card">
     <i class="fa-solid fa-compass-drafting"></i><div class="cx-num">01 · DESIGN</div>
-    <h5>Study design and strategy</h5>
-    <p>Plan the next study or experiment: the question, data, methods and evidence criteria.</p>
-    <p class="cx-start">Start with: a strategy session</p>
+    <h5>Analysis strategy and systems design</h5>
+    <p>Plan the analysis behind your study, and design how computation and wet-lab work feed each other in an iterative loop.</p>
   </div>
   <div class="cx-card">
     <i class="fa-solid fa-chart-line"></i><div class="cx-num">02 · ANALYSE</div>
-    <h5>Analysis and review</h5>
-    <p>Genomic and transcriptomic data, from variants to expression to screens, on reproducible pipelines; public data reanalysis; independent review.</p>
-    <p class="cx-start">Start with: an analysis review</p>
+    <h5>Analysis review and support</h5>
+    <p>Independent review of your team's analyses, with hands-on support where it adds most.</p>
   </div>
   <div class="cx-card">
     <i class="fa-solid fa-ranking-star"></i><div class="cx-num">03 · PRIORITISE</div>
     <h5>Evidence for hit selection</h5>
-    <p>Layer your hits with evidence from public and in-house datasets, rank them on criteria agreed upfront, and explore them in custom visualisations.</p>
-    <p class="cx-start">Start with: an evidence package</p>
+    <p>Combine your own and public evidence, agree criteria upfront, and rank hits transparently.</p>
   </div>
   <div class="cx-card">
     <i class="fa-solid fa-seedling"></i><div class="cx-num">04 · SUSTAIN</div>
     <h5>Training and lab practice</h5>
-    <p>Hands-on training, reproducible housekeeping and playbooks, so your team runs the work.</p>
-    <p class="cx-start">Start with: a lab setup</p>
+    <p>Training, reproducible practices and playbooks, so your team runs the work.</p>
   </div>
 </div>
 <p class="cx-loop">Design → Analyse → Prioritise → Sustain: start at any stage.</p>
 
 
 <blockquote class="cx-quote">
-  As a newly established laboratory with limited manpower, we greatly benefited from Yuka's invaluable training and support, which <b>accelerated the establishment of our bioinformatics workflows</b>. Her rigorous approach to bioinformatics documentation and data management provided a robust framework for ensuring reproducibility, traceability, and long-term continuity. Under her guidance, we have gained greater confidence in the reliability and robustness of our bioinformatics pipelines.
+  As a newly established laboratory with limited manpower, we greatly benefited from Yuka's invaluable training and support, which accelerated the establishment of our bioinformatics workflows. Her rigorous approach to bioinformatics documentation and data management provided a robust framework for ensuring reproducibility, traceability, and long-term continuity. Under her guidance, we have gained greater confidence in the reliability and robustness of our bioinformatics pipelines.
   <footer>Assistant Professor Cheryl Lee, PhD, Department of Microbiology and Immunology, NUS</footer>
 </blockquote>
 
-<br />
-
 ---
 
-<h4>For AI-for-biology companies</h4>
+<h4>For biotech and AI-for-biology companies</h4>
 
-<p>Turning AI output into results scientists trust takes domain depth. I help you build that into your product.</p>
+<p>Whether you're building an AI platform or your own discovery pipeline, I can act as your senior bioinformatics lead, helping your team turn data into results scientists trust.</p>
 
 <div class="cx-pipe">
-  <div class="cx-node"><i class="fa-solid fa-robot"></i>Your AI tool</div><span class="cx-arrow">→</span>
+  <div class="cx-node"><i class="fa-solid fa-database"></i>Your data, pipeline or AI tool</div><span class="cx-arrow">→</span>
   <div class="cx-node cx-me"><i class="fa-solid fa-user-check"></i>Genomics expertise built in</div><span class="cx-arrow">→</span>
-  <div class="cx-node"><i class="fa-solid fa-circle-check"></i>Results your users trust</div>
+  <div class="cx-node"><i class="fa-solid fa-circle-check"></i>Results your team and users trust</div>
 </div>
 
-<div class="cx-tiles">
-  <div class="cx-tile"><i class="fa-solid fa-vial-circle-check"></i><p><b>Benchmarking</b><br>Test data, expected results, expert review</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-diagram-project"></i><p><b>Workflow know-how</b><br>Tools, parameters, QC checks</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>User-facing science</b><br>Use cases, demos, user conversations</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-compass"></i><p><b>Advisory</b><br>Part-time input on roadmap</p></div>
+<div class="cx-tiles cx-tiles3">
+  <div class="cx-tile"><i class="fa-solid fa-route"></i><p><b>Scientific / bioinformatics roadmap</b><br>Which workflows and data types to support, and in what order</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-clipboard-check"></i><p><b>Validation strategy</b><br>What "correct" looks like for each workflow, and how to demonstrate it</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-user-shield"></i><p><b>Expert review design</b><br>Where expert judgement matters most, and sensible defaults for non-experts</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-server"></i><p><b>Pipelines and infrastructure</b><br>Modular, reproducible pipelines that plug into internal analytics platforms, on cloud and on-prem compute (e.g. AWS, Nextflow, Jenkins)</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-dna"></i><p><b>Domain depth</b><br>High-throughput screens (CRISPR, RNAi), genomics and transcriptomics, oncology, drug discovery, privacy-preserving analytics, systems biology</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>Human-in-the-loop AI</b><br>My particular interest: I prototype tools such as <a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a> and <a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress)</p></div>
 </div>
 
-<br />
 
 ---
 
@@ -143,13 +140,10 @@ nav_order: 3.5
 <p><b>Yuka Suzuki, PhD</b>, independent consultant based in Singapore, working with teams worldwide.</p>
 
 - PhD Computational Biology, Duke-NUS · MSc Cancer Biology, UCL · BSc Life Sciences (Biomedical Sciences), NUS
-- 13 years in genomics and bioinformatics software, across industry (startup, MNC) and academia
-- 11 publications in cancer genomics
-- Engine Biosciences: scientific strategy for an ML-powered combinatorial CRISPR screening platform; target-ranking frameworks; cloud compute infrastructure
-- Illumina: ML drug-target discovery algorithms; clinical genomics benchmarking; cloud, on-prem and privacy-preserving analytics platform development; bioinformatics software product development, launches and customer support
-- Inventor on a patent for causal-gene variant detection
-
-<br />
+- 13 years in genomics and bioinformatics across academia, a biotech startup and a global genomics company
+- **Illumina:** ML algorithm development for drug-target discovery; clinical genomics benchmarking; cloud, on-prem and privacy-preserving analytics platforms; bioinformatics software products at development, launch and support stages
+- **Engine Biosciences:** scientific strategy, algorithm development and cloud infrastructure for an ML-powered combinatorial CRISPR screening platform; target-ranking frameworks
+- 11 publications in cancer genomics · inventor on a patent for causal-gene variant detection
 
 <p>For a 30-minute intro call, email me at <a href="mailto:yuka.w.suzuki@gmail.com?subject=Intro%20call">yuka.w.suzuki@gmail.com</a>.</p>
 
