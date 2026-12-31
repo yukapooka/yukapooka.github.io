@@ -10,6 +10,8 @@ nav_order: 2
 
 <br />
 
+---
+
 <h5><a href="{{ '/consulting/' | relative_url }}">Independent Consultant</a></h5> 
 <h6>Bioinformatics Consulting / Analysis, Training and Lab Practice</h6> 
 <i>Singapore</i> 
