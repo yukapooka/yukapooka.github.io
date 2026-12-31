@@ -12,7 +12,7 @@ nav_order: 3.5
   .cx-card { position: relative; border: 1px solid var(--global-divider-color, #ddd); border-top: 4px solid var(--cx-accent); border-radius: 6px; padding: 0.8rem 0.9rem; background: var(--global-card-bg-color, transparent); }
   .cx-card .cx-num { font-size: 0.8rem; font-weight: 700; color: var(--cx-accent); letter-spacing: 0.05em; }
   .cx-card h5 { font-size: 1rem; margin: 0.2rem 0 0.4rem; }
-  .cx-card p { font-size: 0.88rem; margin: 0 0 0.5rem; }
+  .cx-card p { font-size: 0.8rem; margin: 0 0 0.5rem; }
   .cx-card .cx-start { font-size: 0.8rem; color: var(--global-text-color-light, #777); margin: 0; }
   .cx-loop { text-align: center; font-size: 0.85rem; color: var(--global-text-color-light, #777); margin: 0 0 1rem; }
   .cx-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 1rem 0; }
@@ -51,6 +51,10 @@ nav_order: 3.5
   .cx-startline b { color: var(--cx-accent); }
   .cx-tiles2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
   .cx-sub { font-size: 1.05rem; font-weight: 600; margin: 1.4rem 0 0.4rem; color: var(--global-text-color, #222); }
+  .cx-more { margin: 0.6rem 0 0.4rem; }
+  .cx-more summary { cursor: pointer; color: var(--cx-accent); font-weight: 600; font-size: 0.95rem; }
+  .cx-more ul { margin-top: 0.5rem; }
+  .cx-tile p.cx-desc { font-size: 0.8rem; margin-top: 0.2rem; }
 </style>
 
 <div class="cx-banner">
@@ -62,6 +66,8 @@ nav_order: 3.5
 </div>
 
 <p>I help research teams in academic labs and biotech startups turn sequencing data into conclusions and decisions they can defend, and build the in-house capability to carry the work forward.</p>
+
+<br />
 
 ---
 
@@ -94,7 +100,7 @@ nav_order: 3.5
   <div class="cx-card">
     <i class="fa-solid fa-ranking-star"></i><div class="cx-num">03 · PRIORITISE</div>
     <h5>Evidence for hit selection</h5>
-    <p>Combine your own and public evidence, agree criteria upfront, and rank hits transparently.</p>
+    <p>Weigh the evidence behind each hit against agreed criteria, so you can choose what to follow up with confidence.</p>
   </div>
   <div class="cx-card">
     <i class="fa-solid fa-seedling"></i><div class="cx-num">04 · SUSTAIN</div>
@@ -109,6 +115,8 @@ nav_order: 3.5
   <footer>Assistant Professor Cheryl Lee, PhD, Department of Microbiology and Immunology, NUS</footer>
 </blockquote>
 
+<br />
+
 ---
 
 <h4>For biotech and AI-for-biology companies</h4>
@@ -122,25 +130,33 @@ nav_order: 3.5
 </div>
 
 <div class="cx-tiles cx-tiles2">
-  <div class="cx-tile"><i class="fa-solid fa-route"></i><p><b>Scientific / bioinformatics roadmap</b><br>Which workflows and data types to support, and in what order</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-clipboard-check"></i><p><b>Validation and expert review</b><br>Define what "correct" looks like, how to test it computationally, and where expert review fits</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-server"></i><p><b>Pipelines and platforms</b><br>Modular, reproducible pipelines that plug into your analytics platforms, internal or customer-facing</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>Human-in-the-loop AI</b><br>My particular interest: I prototype tools such as <a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a> and <a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress)</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-route"></i><p><b>Scientific / bioinformatics roadmap</b></p><p class="cx-desc">Which workflows and data types to support, and in what order</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-clipboard-check"></i><p><b>Validation and expert review</b></p><p class="cx-desc">Define what "correct" looks like, how to test it computationally, and where expert review fits</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-server"></i><p><b>Pipelines and platforms</b></p><p class="cx-desc">Modular, reproducible pipelines that plug into your analytics platforms, internal or customer-facing</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>Human-in-the-loop AI</b></p><p class="cx-desc">My particular interest: I prototype tools such as <a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a> and <a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress)</p></div>
 </div>
 
+
+<br />
 
 ---
 
 <h4>Who you'd work with</h4>
 
-<p><b>Yuka Suzuki, PhD</b>, based in Singapore, working with teams worldwide</p>
+<p><b>Yuka Suzuki, PhD</b>, based in Singapore.</p>
 
 - PhD Computational Biology, Duke-NUS · MSc Cancer Biology, UCL · BSc Life Sciences (Biomedical Sciences), NUS
 - 13 years across academia, a biotech startup and a global genomics company
-- **Illumina:** ML algorithm development for drug-target discovery; clinical genomics benchmarking; cloud and on-prem analytics platforms; bioinformatics software products
-- **Engine Biosciences:** strategy, algorithm development and cloud infrastructure for an ML-powered combinatorial CRISPR screening platform
-- **Focus:** high-throughput screens (CRISPR, RNAi), genomics and transcriptomics, oncology, drug discovery, systems biology, data privacy and sharing
-- 11 publications in cancer genomics · patent on causal-gene variant detection
+
+<details class="cx-more">
+  <summary>Experience and focus</summary>
+  <ul>
+    <li><b>Illumina:</b> ML algorithm development for drug-target discovery; clinical genomics benchmarking; cloud and on-prem analytics platforms; bioinformatics software products</li>
+    <li><b>Engine Biosciences:</b> strategy, algorithm development and cloud infrastructure for an ML-powered combinatorial CRISPR screening platform</li>
+    <li><b>Focus:</b> high-throughput screens (CRISPR, RNAi), genomics and transcriptomics, oncology, drug discovery, systems biology, data privacy and sharing</li>
+    <li>11 publications in cancer genomics · patent on causal-gene variant detection</li>
+  </ul>
+</details>
 
 <div class="cx-btns">
   <a class="cx-btn cx-btn-primary" href="mailto:yuka.w.suzuki@gmail.com?subject=Consulting%20enquiry"><i class="fa-solid fa-envelope"></i> Email me for an intro call</a>
