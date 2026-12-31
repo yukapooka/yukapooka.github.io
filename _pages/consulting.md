@@ -18,7 +18,7 @@ nav_order: 3.5
   .cx-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 1rem 0; }
   .cx-step { border: 1px solid var(--cx-accent); border-radius: 999px; padding: 0.35rem 0.85rem; font-size: 0.88rem; white-space: nowrap; }
   .cx-arrow { color: var(--cx-accent); font-weight: 700; }
-  .cx-quote { border-left: 4px solid var(--cx-accent); padding: 0.6rem 1rem; margin: 1.2rem 0; font-style: italic; }
+  .cx-quote { border-left: 4px solid var(--cx-accent); padding: 0.6rem 1rem; margin: 1.2rem 0; font-style: italic; font-size: 0.92rem; }
   .cx-quote footer { font-style: normal; font-size: 0.85rem; margin-top: 0.5rem; color: var(--global-text-color-light, #777); }
   .cx-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 0.75rem; margin: 1rem 0; }
   .cx-tile { text-align: center; border: 1px solid var(--global-divider-color, #ddd); border-radius: 6px; padding: 0.9rem 0.6rem; }
@@ -51,9 +51,6 @@ nav_order: 3.5
   .cx-startline b { color: var(--cx-accent); }
   .cx-tiles2 { grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
   .cx-sub { font-size: 1.05rem; font-weight: 600; margin: 1.4rem 0 0.4rem; color: var(--global-text-color, #222); }
-  .cx-more { margin: 0.6rem 0 0.4rem; }
-  .cx-more summary { cursor: pointer; color: var(--cx-accent); font-weight: 600; font-size: 0.95rem; }
-  .cx-more ul { margin-top: 0.5rem; }
   .cx-tile p.cx-desc { font-size: 0.8rem; margin-top: 0.2rem; }
 </style>
 
@@ -143,20 +140,14 @@ nav_order: 3.5
 
 <h4>Who you'd work with</h4>
 
-<p><b>Yuka Suzuki, PhD</b>, based in Singapore.</p>
+<p><b>Yuka Suzuki, PhD</b>, based in Singapore</p>
 
 - PhD Computational Biology, Duke-NUS · MSc Cancer Biology, UCL · BSc Life Sciences (Biomedical Sciences), NUS
 - 13 years across academia, a biotech startup and a global genomics company
+- **Illumina:** ML target discovery · clinical genomics benchmarking · analytics platforms · software products
+- **Engine Biosciences:** platform strategy · algorithm development · cloud infrastructure · CRISPR screens
+- **Focus:** high-throughput screens (CRISPR, RNAi) · genomics and transcriptomics · oncology · drug discovery · systems biology · data privacy and sharing
 
-<details class="cx-more">
-  <summary>Experience and focus</summary>
-  <ul>
-    <li><b>Illumina:</b> ML algorithm development for drug-target discovery; clinical genomics benchmarking; cloud and on-prem analytics platforms; bioinformatics software products</li>
-    <li><b>Engine Biosciences:</b> strategy, algorithm development and cloud infrastructure for an ML-powered combinatorial CRISPR screening platform</li>
-    <li><b>Focus:</b> high-throughput screens (CRISPR, RNAi), genomics and transcriptomics, oncology, drug discovery, systems biology, data privacy and sharing</li>
-    <li>11 publications in cancer genomics · patent on causal-gene variant detection</li>
-  </ul>
-</details>
 
 <div class="cx-btns">
   <a class="cx-btn cx-btn-primary" href="mailto:yuka.w.suzuki@gmail.com?subject=Consulting%20enquiry"><i class="fa-solid fa-envelope"></i> Email me for an intro call</a>
