@@ -63,6 +63,8 @@ nav_order: 3.5
 
 <p>I help research teams in academic labs and biotech startups turn sequencing data into conclusions and decisions they can defend, and build the in-house capability to carry the work forward.</p>
 
+<br />
+
 ---
 
 <h4>For academic labs</h4>
@@ -78,6 +80,8 @@ nav_order: 3.5
   <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-person-walking-arrow-right"></i><p>Know-how leaves with the RA</p></div><div class="cx-caption">04 Sustain</div></div>
   <div class="cx-item"><div class="cx-tile"><i class="fa-solid fa-rotate"></i><p>Results hard to reproduce</p></div><div class="cx-caption">04 Sustain</div></div>
 </div>
+
+
 
 <h5 class="cx-sub">What I offer</h5>
 
@@ -111,6 +115,8 @@ nav_order: 3.5
   <footer>Assistant Professor Cheryl Lee, PhD, Department of Microbiology and Immunology, NUS</footer>
 </blockquote>
 
+<br />
+
 ---
 
 <h4>For biotech and AI-for-biology companies</h4>
@@ -132,6 +138,7 @@ nav_order: 3.5
   <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>Human-in-the-loop AI</b><br>My particular interest: I prototype tools such as <a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a> and <a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress)</p></div>
 </div>
 
+<br />
 
 ---
 
