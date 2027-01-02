@@ -46,10 +46,10 @@ nav_order: 2
 <h6><b>Staff Bioinformatics Scientist, Open Innovation</b> <i>Oct 2021 – May 2023</i></h6>
 
 <ul style="padding-left: 30px;">
+    <li>Prototyped platform features from customer use cases, including drug-target discovery, and developed them with engineering for release.</li>
     <li>Developed ML algorithms for drug-target discovery on UK Biobank data for an external drug-discovery collaboration, and the cloud-scale platform to run them.</li>
-    <li>Defined use cases and product requirements for new analytical features on a genomics analytics platform.</li>
     <li>Evaluated privacy-preserving approaches to shape data-sharing requirements.</li>
-    <li>Turned research-user needs into reproducible product demonstrations for population genomics.</li>
+    <li>Created playbooks and Jupyter notebook tutorials that turned research-user needs into reproducible population genomics workflows.</li>
 </ul>
 
 
@@ -106,6 +106,7 @@ nav_order: 2
 
 <ul style="padding-left: 30px;">
     <li>Analysis strategy and systems design, linking computation with wet-lab work</li>
+    <li>Algorithm development: ML for drug-target discovery, screen analysis and target ranking</li>
     <li>Building bioinformatics capability: pipelines, data practices and training</li>
     <li>Turning user needs into requirements and analytical features</li>
     <li>Validation and benchmarking of algorithms and workflows</li>
