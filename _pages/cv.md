@@ -26,6 +26,25 @@ nav_order: 2
 
 ---
 
+<h5>Independent AI Projects</h5>
+<h6>Human-in-the-Loop AI · Evaluation and Validation</h6>
+<i>Singapore</i>
+
+<p>Self-directed projects after Illumina, exploring how AI can support scientific and product decisions with people reviewing each step.</p>
+
+
+<h6><b>Independent Builder</b> <i>Sep 2025 – present</i></h6>
+
+<ul style="padding-left: 30px;">
+    <li><a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a> (live): a human-in-the-loop LLM tool that assesses AI use cases for fit, value, risk and evidence readiness, and drafts a validation plan with move-forward and stop criteria.</li>
+    <li><a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress): an agent that ranks drug targets on an evidence rubric, with citation checks, a second-model critic and an expert review queue.</li>
+    <li><a href="https://github.com/yukapooka/coffee-archive-copilot">Coffee Archive Copilot</a>: a full-stack web app built through agentic AI coding.</li>
+</ul>
+
+<br />
+
+---
+
 <h5><a href="https://www.illumina.com/">Illumina</a></h5>
 <h6>Clinical Genomics · Analytics Platforms · Drug Discovery</h6>
 <i>Singapore</i>
@@ -36,8 +55,8 @@ nav_order: 2
 <h6><b>Staff Bioinformatics Scientist, Clinical Genomics</b> <i>May 2023 – Aug 2025</i></h6>
 
 <ul style="padding-left: 30px;">
-    <li>Defined requirements for an internal cloud-based sequencing analytics platform and led its rollout, cutting time-to-insight by 70%.</li>
-    <li>Defined evaluation metrics, acceptance criteria and benchmarking for a clinical oncology algorithm on a path to regulated use.</li>
+    <li>Defined requirements for a modular analytics subplatform for a new sequencing instrument and led its build-out, cutting time-to-insight by 70%.</li>
+    <li>Defined evaluation metrics, acceptance criteria and benchmarking for clinical oncology algorithms on a path to regulated use; refined them against real-world datasets and worked with engineering on production clinical software.</li>
     <li>Automated design-verification test pipelines used across teams, enabling self-serve quality checks for non-technical users.</li>
     <li>Mentored scientists across multiple research teams in reusable data workflows and coding practices.</li>
 </ul>
@@ -47,7 +66,7 @@ nav_order: 2
 
 <ul style="padding-left: 30px;">
     <li>Prototyped platform features from customer use cases, including drug-target discovery, and developed them with engineering for release.</li>
-    <li>Developed ML algorithms for drug-target discovery on UK Biobank data for an external drug-discovery collaboration, and the cloud-scale platform to run them.</li>
+    <li>Developed ML algorithms for drug-target discovery for an external collaboration, linking biobank genetic data to clinical outcomes across neurological and metabolic indications, and the cloud-scale platform to run them.</li>
     <li>Evaluated privacy-preserving approaches to shape data-sharing requirements.</li>
     <li>Created playbooks and Jupyter notebook tutorials that turned research-user needs into reproducible population genomics workflows.</li>
 </ul>
@@ -77,8 +96,9 @@ nav_order: 2
 <ul style="padding-left: 30px;">
     <li>Built the cloud infrastructure, pipelines and tooling for a combinatorial CRISPR screening and ML discovery platform in four months.</li>
     <li>Automated high-throughput screen analysis from three weeks to 30 minutes, delivered as a self-serve tool for bench scientists.</li>
+    <li>Ran an iterative discovery loop: ML on multi-omic evidence, evidence review, then CRISPR screen validation, with results fed back into the models.</li>
     <li>Developed target-ranking and evidence-review frameworks to prioritise hits for validation.</li>
-    <li>Set platform vision and technical strategy with leadership.</li>
+    <li>Assessed the scientific and competitive landscape to set the platform's focus, vision and technical strategy with leadership.</li>
     <li>Led and grew a computational team across the US and Singapore.</li>
 </ul>
 
@@ -117,13 +137,15 @@ nav_order: 2
 <br />
 
 ---
-<h4>Education and IP</h4>
+<h4>Education, IP and Awards</h4>
 
 <ul style="padding-left: 30px;">
     <li>PhD Computational Biology, Duke-NUS Medical School</li>
     <li>MSc Cancer Biology, University College London</li>
     <li>BSc Life Sciences (Biomedical Sciences), National University of Singapore</li>
     <li>Inventor, patent WO2025137320A1 on causal-gene variant detection</li>
+    <li>AWS Certified Solutions Architect – Associate (2020)</li>
+    <li>Young Innovator's Award (2025)</li>
 </ul>
 
 <br />

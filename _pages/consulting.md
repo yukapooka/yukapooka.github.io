@@ -130,7 +130,7 @@ nav_order: 2.5
   <div class="cx-tile"><i class="fa-solid fa-route"></i><p><b>Scientific / bioinformatics roadmap</b></p><p class="cx-desc">Which workflows and data types to support, and in what order</p></div>
   <div class="cx-tile"><i class="fa-solid fa-clipboard-check"></i><p><b>Validation and expert review</b></p><p class="cx-desc">Define what "correct" looks like, how to test it computationally, and where expert review fits</p></div>
   <div class="cx-tile"><i class="fa-solid fa-server"></i><p><b>Pipelines and platforms</b></p><p class="cx-desc">Modular, reproducible pipelines that plug into your analytics platforms, internal or customer-facing</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>Human-in-the-loop and responsible AI</b></p><p class="cx-desc">Growing interests, in biology and beyond: human-in-the-loop design, responsible AI and AI validation. Prototypes: <a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a>, <a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress).</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>Human-in-the-loop and responsible AI</b></p><p class="cx-desc">Growing interests, in biology and beyond: human-in-the-loop design, responsible AI and AI validation. Prototypes: <a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a> (live), <a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress).</p></div>
 </div>
 
 
@@ -142,11 +142,11 @@ nav_order: 2.5
 
 <p><b>Yuka Suzuki, PhD</b>, based in Singapore</p>
 
-- PhD Computational Biology, Duke-NUS · MSc Cancer Biology, UCL · BSc Life Sciences (Biomedical Sciences), NUS
+- PhD Computational Biology, Duke-NUS · MSc Cancer Biology, UCL · BSc Life Sciences (Biomedical Sciences), NUS · AWS Certified Solutions Architect
 - 13 years across academia, a biotech startup and a global genomics company
 - **Illumina:** ML target discovery · clinical genomics benchmarking · analytics platforms · software products
 - **Engine Biosciences:** platform strategy · algorithm development · cloud infrastructure · CRISPR screens
-- **Focus:** high-throughput screens (CRISPR, RNAi) · genomics and transcriptomics · oncology · drug discovery · systems biology · data privacy and sharing
+- **Focus:** high-throughput screens (CRISPR, RNAi) · genomics and transcriptomics · oncology · drug discovery · biomarker discovery · population genomics · systems biology · data privacy and sharing
 
 
 <div class="cx-btns">
