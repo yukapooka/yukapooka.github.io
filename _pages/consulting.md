@@ -130,7 +130,7 @@ nav_order: 3.5
   <div class="cx-tile"><i class="fa-solid fa-route"></i><p><b>Scientific / bioinformatics roadmap</b></p><p class="cx-desc">Which workflows and data types to support, and in what order</p></div>
   <div class="cx-tile"><i class="fa-solid fa-clipboard-check"></i><p><b>Validation and expert review</b></p><p class="cx-desc">Define what "correct" looks like, how to test it computationally, and where expert review fits</p></div>
   <div class="cx-tile"><i class="fa-solid fa-server"></i><p><b>Pipelines and platforms</b></p><p class="cx-desc">Modular, reproducible pipelines that plug into your analytics platforms, internal or customer-facing</p></div>
-  <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>Human-in-the-loop AI</b></p><p class="cx-desc">My particular interest: I prototype tools such as <a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a> and <a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress)</p></div>
+  <div class="cx-tile"><i class="fa-solid fa-people-arrows"></i><p><b>Human-in-the-loop and responsible AI</b></p><p class="cx-desc">Growing interests, in biology and beyond: human-in-the-loop design, responsible AI and AI validation. Prototypes: <a href="{{ '/projects/aifit/' | relative_url }}">AIFit</a>, <a href="https://github.com/yukapooka/target-evidence-agent">Target Evidence Agent</a> (in progress).</p></div>
 </div>
 
 
@@ -151,6 +151,7 @@ nav_order: 3.5
 
 <div class="cx-btns">
   <a class="cx-btn cx-btn-primary" href="mailto:yuka.w.suzuki@gmail.com?subject=Consulting%20enquiry"><i class="fa-solid fa-envelope"></i> Email me for an intro call</a>
+  <a class="cx-btn" href="{{ '/resume/' | relative_url }}"><i class="fa-solid fa-file-lines"></i> Resume</a>
   <a class="cx-btn" href="https://www.linkedin.com/in/suzukiyuka/"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
   <a class="cx-btn" href="https://scholar.google.com/citations?hl=en&user=lIh6QvUAAAAJ"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a>
 </div>
