@@ -7,19 +7,19 @@ nav_order: 2
 
 ---
 
-<h5><a href="{{ '/consulting/' | relative_url }}">Independent Consultant</a></h5> 
-<h6>Bioinformatics Consulting / Analysis, Training and Lab Practice</h6> 
-<i>Singapore</i> 
+<h5><a href="{{ '/consulting/' | relative_url }}">Independent Consultant</a></h5>
+<h6>Bioinformatics Consulting</h6>
+<i>Singapore</i>
 
-<p>Help academic labs and biotech startups build bioinformatics capability, from study design and analysis to training their own teams.</p> 
+<p>Help academic labs and biotech startups build bioinformatics capability, from analysis strategy to teams that run the work themselves.</p>
 
 
-<h6><b>Independent Bioinformatics Consultant</b> <i>Nov 2026 – present</i></h6> 
+<h6><b>Independent Bioinformatics Consultant</b> <i>Nov 2026 – present</i></h6>
 
 <ul style="padding-left: 30px;">
-    <li>Build bioinformatics capability in newly established research labs: reproducible analysis pipelines, data management practices and documentation the team can run and extend on its own.</li> 
-    <li>Train lab members to carry out and interpret analyses independently, through hands-on sessions and written playbooks.</li> 
-    <li>Scope each engagement with a written statement of work, milestones and acceptance tests, with a support window after handover.</li> 
+    <li>Build bioinformatics capability in research labs: reproducible pipelines, data management practices and documentation the team can run and extend.</li>
+    <li>Train lab members to carry out and interpret analyses independently, through hands-on sessions and written playbooks.</li>
+    <li>Scope each engagement with a written statement of work, milestones and acceptance tests.</li>
 </ul>
 
 <br />
@@ -27,38 +27,38 @@ nav_order: 2
 ---
 
 <h5><a href="https://www.illumina.com/">Illumina</a></h5>
-<h6>Genomics / Product and Workflow Development</h6>
+<h6>Clinical Genomics · Analytics Platforms · Drug Discovery</h6>
 <i>Singapore</i>
 
-<p>Worked in regulated healthcare and genomics contexts where technical outputs needed to support real-world interpretation and action.</p>
+<p>Designed and validated analytics systems that connect sequencing data, algorithms and users in clinical and research genomics.</p>
 
 
 <h6><b>Staff Bioinformatics Scientist, Clinical Genomics</b> <i>May 2023 – Aug 2025</i></h6>
 
 <ul style="padding-left: 30px;">
-    <li>Led requirements definition and rollout of an internal cloud-based sequencing analytics platform, materially improving turnaround time for internal users.</li>
-    <li>Defined product metrics and benchmarking approaches for a clinical oncology algorithm.</li>
-    <li>Automated design-verification test workflows, improving analysis speed and enabling more self-serve quality checks for non-technical users.</li>
-    <li>Supported scientists across multiple teams in adopting reusable data workflows and coding practices.</li>
+    <li>Defined requirements for an internal cloud-based sequencing analytics platform and led its rollout, cutting time-to-insight by 70%.</li>
+    <li>Defined evaluation metrics, acceptance criteria and benchmarking for a clinical oncology algorithm on a path to regulated use.</li>
+    <li>Automated design-verification test pipelines used across teams, enabling self-serve quality checks for non-technical users.</li>
+    <li>Mentored scientists across multiple research teams in reusable data workflows and coding practices.</li>
 </ul>
 
 
 <h6><b>Staff Bioinformatics Scientist, Open Innovation</b> <i>Oct 2021 – May 2023</i></h6>
 
 <ul style="padding-left: 30px;">
-    <li>Delivered a cloud-scale machine learning platform to support an external drug discovery collaboration.</li>
+    <li>Developed ML algorithms for drug-target discovery on UK Biobank data for an external drug-discovery collaboration, and the cloud-scale platform to run them.</li>
     <li>Defined use cases and product requirements for new analytical features on a genomics analytics platform.</li>
-    <li>Evaluated privacy-preserving approaches to inform data-sharing requirements.</li>
-    <li>Translated research-user needs into reproducible product demonstrations for population genomics contexts.</li>
+    <li>Evaluated privacy-preserving approaches to shape data-sharing requirements.</li>
+    <li>Turned research-user needs into reproducible product demonstrations for population genomics.</li>
 </ul>
 
 
 <h6><b>Senior Bioinformatics Scientist, Commercial Bioinformatics</b> <i>Oct 2019 – Oct 2021</i></h6>
 
 <ul style="padding-left: 30px;">
-    <li>Captured and synthesised customer feature requests and pain points across APJ, helping inform roadmap and quality-improvement priorities across multiple genomics software products.</li>
-    <li>Identified and escalated an undocumented product limitation, coordinating stress-testing and supporting clearer documentation of the constraint.</li>
-    <li>Developed and delivered technical training workshops and product demonstrations for customers and partners across APJ.</li>
+    <li>Synthesised customer needs and pain points across APJ to inform roadmaps for genomics software products (BaseSpace, DRAGEN, Illumina Connected Analytics).</li>
+    <li>Identified and escalated product limitations and quality issues, leading testing and clearer documentation.</li>
+    <li>Delivered technical training and product demonstrations for customers and partners across APJ.</li>
 </ul>
 
 <br />
@@ -66,21 +66,20 @@ nav_order: 2
 ---
 
 <h5><a href="https://www.enginebio.com/">Engine Biosciences</a></h5>
-<h6>Computational Biology / Infrastructure and Workflow Development</h6>
+<h6>Computational Biology · Platform and Capability Building</h6>
 <i>Singapore</i>
 
-<p>Worked across technical systems, scientific workflows, and early capability building in a fast-moving biotech startup environment.</p>
+<p>Built a computational discovery capability from zero in a CRISPR- and ML-driven biotech startup.</p>
 
 
 <h6><b>Lead Bioinformatics R&D</b> <i>Apr 2018 – Oct 2019</i></h6>
 
 <ul style="padding-left: 30px;">
-    <li>Helped establish a new computational discovery capability by defining requirements for compute, tooling, and analytical workflows.</li>
-    <li>Built cloud-based computational infrastructure and translated research goals into practical execution plans across scientific and engineering teams.</li>
-    <li>Coordinated cross-functional work across multiple teams to keep analytical deliverables aligned with collaboration timelines and broader business priorities.</li>
-    <li>Helped shape the direction of an oncology analytics effort by clarifying use cases, analytical needs, and execution priorities for leadership discussions.</li>
-    <li>Automated a high throughput genetic-screening analysis workflow, materially reducing turnaround time and improving reproducibility.</li>
-    <li>Hired and supported a growing computational team during an early stage of capability buildout.</li>
+    <li>Built the cloud infrastructure, pipelines and tooling for a combinatorial CRISPR screening and ML discovery platform in four months.</li>
+    <li>Automated high-throughput screen analysis from three weeks to 30 minutes, delivered as a self-serve tool for bench scientists.</li>
+    <li>Developed target-ranking and evidence-review frameworks to prioritise hits for validation.</li>
+    <li>Set platform vision and technical strategy with leadership.</li>
+    <li>Led a 10-scientist team across the US and Singapore, and hired six computational scientists.</li>
 </ul>
 
 <br />
@@ -88,32 +87,42 @@ nav_order: 2
 ---
 
 <h5><a href="https://www.duke-nus.edu.sg/admissions/phd">Duke-NUS Medical School</a></h5>
-<h6>Computational Biology / Bioinformatics / Analytics</h6>
+<h6>Computational Cancer Genomics</h6>
 <i>Singapore</i>
-
-<p>Built a strong technical foundation in computational biology, genomics, and data-intensive research through PhD training.</p>
 
 
 <h6><b>PhD Researcher, Computational Cancer Genomics</b> <i>May 2013 – Apr 2018</i></h6>
 
 <ul style="padding-left: 30px;">
-    <li>Designed and launched an next-generation sequencing (NGS) cancer gene panel, defining the clinical use case and leading cross-disciplinary development with clinicians and biologists.</li>
+    <li>Designed and launched a next-generation sequencing (NGS) cancer gene panel, defining the clinical use case with clinicians and biologists.</li>
     <li>Co-authored 10 peer-reviewed publications in computational cancer genomics.</li>
-    <li>Organised annual data analytics workshops for 40+ postdoctoral fellows and clinician scientists across 3 years, translating complex computational methods for non-technical healthcare audiences.</li>
+    <li>Ran annual data analytics workshops for 40+ postdoctoral fellows and clinician-scientists over three years.</li>
 </ul>
 
 <br />
 
 ---
-<h4>Core Strengths </h4>
+<h4>Core Strengths</h4>
 
 <ul style="padding-left: 30px;">
-    <li>Workflow and requirements definition</li>
-    <li>Technical translation across scientific and software teams</li>
-    <li>Analytical workflow development</li>
-    <li>Cross-functional program execution</li>
-    <li>Risk assessment and issue escalation</li>
-    <li>Healthcare, genomics, and regulated-environment context</li>
+    <li>Analysis strategy and systems design, linking computation with wet-lab work</li>
+    <li>Building bioinformatics capability: pipelines, data practices and training</li>
+    <li>Turning user needs into requirements and analytical features</li>
+    <li>Validation and benchmarking of algorithms and workflows</li>
+    <li>Cloud and on-prem analytics infrastructure</li>
+    <li>Domains: high-throughput screens, oncology, drug discovery, clinical genomics</li>
+</ul>
+
+<br />
+
+---
+<h4>Education and IP</h4>
+
+<ul style="padding-left: 30px;">
+    <li>PhD Computational Biology, Duke-NUS Medical School</li>
+    <li>MSc Cancer Biology, University College London</li>
+    <li>BSc Life Sciences (Biomedical Sciences), National University of Singapore</li>
+    <li>Inventor, patent WO2025137320A1 on causal-gene variant detection</li>
 </ul>
 
 <br />
