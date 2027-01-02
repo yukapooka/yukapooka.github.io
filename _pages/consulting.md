@@ -3,7 +3,7 @@ layout: page
 title: consulting
 permalink: /consulting/
 nav: true
-nav_order: 3.5
+nav_order: 2.5
 ---
 
 <style>
@@ -153,5 +153,6 @@ nav_order: 3.5
   <a class="cx-btn cx-btn-primary" href="mailto:yuka.w.suzuki@gmail.com?subject=Consulting%20enquiry"><i class="fa-solid fa-envelope"></i> Email me for an intro call</a>
   <a class="cx-btn" href="{{ '/resume/' | relative_url }}"><i class="fa-solid fa-file-lines"></i> Resume</a>
   <a class="cx-btn" href="https://www.linkedin.com/in/suzukiyuka/"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+  <a class="cx-btn" href="https://github.com/yukapooka"><i class="fa-brands fa-github"></i> GitHub</a>
   <a class="cx-btn" href="https://scholar.google.com/citations?hl=en&user=lIh6QvUAAAAJ"><i class="fa-solid fa-graduation-cap"></i> Google Scholar</a>
 </div>

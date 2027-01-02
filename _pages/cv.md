@@ -79,7 +79,7 @@ nav_order: 2
     <li>Automated high-throughput screen analysis from three weeks to 30 minutes, delivered as a self-serve tool for bench scientists.</li>
     <li>Developed target-ranking and evidence-review frameworks to prioritise hits for validation.</li>
     <li>Set platform vision and technical strategy with leadership.</li>
-    <li>Led a 10-scientist team across the US and Singapore, and hired six computational scientists.</li>
+    <li>Led and grew a computational team across the US and Singapore.</li>
 </ul>
 
 <br />
@@ -96,7 +96,7 @@ nav_order: 2
 <ul style="padding-left: 30px;">
     <li>Designed and launched a next-generation sequencing (NGS) cancer gene panel, defining the clinical use case with clinicians and biologists.</li>
     <li>Co-authored 10 peer-reviewed publications in computational cancer genomics.</li>
-    <li>Ran annual data analytics workshops for 40+ postdoctoral fellows and clinician-scientists over three years.</li>
+    <li>Ran annual data analytics workshops for postdoctoral fellows and clinician-scientists.</li>
 </ul>
 
 <br />
